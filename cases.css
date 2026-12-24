@@ -1,0 +1,24 @@
+/* =====================================================================
+   Portfolio: filters and the full work grid.
+   ===================================================================== */
+.projects { padding-bottom: var(--section); }
+.projects .filters { position: sticky; top: var(--header-h); z-index: 5; margin: 0 calc(var(--gutter) * -1) clamp(40px, 5vw, 64px); padding: 12px var(--gutter); background: var(--bg); border-bottom: 1px solid transparent; transition: border-color var(--t); }
+.projects .filters.is-stuck { border-bottom-color: var(--line); }
+.work-grid.is-filtered .work { grid-column: span 6; margin-top: 0; }
+.work-grid.is-filtered .work-media { aspect-ratio: 4 / 3; }
+.projects .work--lg .work-media { aspect-ratio: 16 / 11; }
+.projects .work--sm .work-media { aspect-ratio: 4 / 3.6; }
+@media (max-width: 920px) {
+    .work-grid.is-filtered .work { grid-column: span 12; }
+    .projects .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    .projects .filters::-webkit-scrollbar { display: none; }
+    .projects .filter { flex: none; }
+    .projects .work--lg .work-media, .projects .work--sm .work-media { aspect-ratio: 4 / 3; }
+}
+
+/* ---------- Groups: every direction is its own block ---------- */
+.work-group + .work-group { margin-top: clamp(88px, 10vw, 152px); }
+.group-title { display: flex; align-items: baseline; gap: 8px; margin-bottom: clamp(32px, 4vw, 56px); padding-top: var(--s-5); border-top: 1px solid var(--line); font-size: clamp(26px, 2.6vw, 38px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+.group-title sup { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+.projects.is-filtered .work-group[hidden] { display: none; }
+.projects.is-filtered .work-group { margin-top: 0; }

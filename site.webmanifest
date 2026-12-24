@@ -1,0 +1,13 @@
+{
+  "name": "FRIDRIX STUDIO",
+  "short_name": "FRIDRIX",
+  "description": "Студия дизайна и разработки цифровых продуктов",
+  "start_url": "/",
+  "icons": [
+    { "src": "favicon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#F5F3EF",
+  "background_color": "#F5F3EF",
+  "display": "standalone"
+}
